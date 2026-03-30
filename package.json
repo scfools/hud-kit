@@ -1,0 +1,64 @@
+{
+  "name": "@scfools/hud-kit",
+  "version": "0.1.0",
+  "description": "Tactical HUD component library for Star Citizen data visualization",
+  "license": "MIT",
+  "peerDependencies": {
+    "@angular/common": "^19.0.0 || ^20.0.0",
+    "@angular/core": "^19.0.0 || ^20.0.0"
+  },
+  "keywords": [
+    "angular",
+    "components",
+    "hud",
+    "star-citizen",
+    "data-visualization"
+  ],
+  "sideEffects": false,
+  "module": "fesm2022/scfools-hud-kit.mjs",
+  "typings": "index.d.ts",
+  "exports": {
+    "./package.json": {
+      "default": "./package.json"
+    },
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./fesm2022/scfools-hud-kit.mjs"
+    },
+    "./charts": {
+      "types": "./charts/index.d.ts",
+      "default": "./fesm2022/scfools-hud-kit-charts.mjs"
+    },
+    "./chrome": {
+      "types": "./chrome/index.d.ts",
+      "default": "./fesm2022/scfools-hud-kit-chrome.mjs"
+    },
+    "./comparison": {
+      "types": "./comparison/index.d.ts",
+      "default": "./fesm2022/scfools-hud-kit-comparison.mjs"
+    },
+    "./controls": {
+      "types": "./controls/index.d.ts",
+      "default": "./fesm2022/scfools-hud-kit-controls.mjs"
+    },
+    "./edge": {
+      "types": "./edge/index.d.ts",
+      "default": "./fesm2022/scfools-hud-kit-edge.mjs"
+    },
+    "./headers": {
+      "types": "./headers/index.d.ts",
+      "default": "./fesm2022/scfools-hud-kit-headers.mjs"
+    },
+    "./stats": {
+      "types": "./stats/index.d.ts",
+      "default": "./fesm2022/scfools-hud-kit-stats.mjs"
+    },
+    "./tokens": {
+      "types": "./tokens/index.d.ts",
+      "default": "./fesm2022/scfools-hud-kit-tokens.mjs"
+    }
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  }
+}
