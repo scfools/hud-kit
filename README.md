@@ -60,6 +60,13 @@ App shell components: navigation bars, status indicators.
 import { HudTopBar, HudSideNav, HudStatusBadge, HudBottomBar } from '@scfools/hud-kit/chrome';
 ```
 
+- **HudTopBar** — Fixed header with system name, tab navigation, action slot
+- **HudSideNav** — Left sidebar with nav items, CTA button, footer links
+- **HudStatusBadge** — Inline status pill (ok/warn/crit variants)
+- **HudBottomBar** — Footer status bar with highlighted segments
+
+![Chrome Components](docs/screenshots/a-chrome.png)
+
 ### `@scfools/hud-kit/headers`
 
 Page and section title components.
@@ -67,6 +74,11 @@ Page and section title components.
 ```ts
 import { HudPageTitle, HudSectionHeader } from '@scfools/hud-kit/headers';
 ```
+
+- **HudPageTitle** — Large title with reference subtitle, optional timestamp readout
+- **HudSectionHeader** — 4 variants: bracket, dot, border-white, border-cyan
+
+![Header Components](docs/screenshots/b-headers.png)
 
 ### `@scfools/hud-kit/stats`
 
@@ -79,6 +91,19 @@ import {
   HudSegmentedBar, HudControlSurfaceRow, HudCombatRating
 } from '@scfools/hud-kit/stats';
 ```
+
+- **HudKpiCard** — Large KPI with label, value, unit, delta, accent color
+- **HudCompactStat** — Smaller inline stat
+- **HudStatUnderbar** — KPI with colored underline bar
+- **HudDelta** — Inline percentage change indicator
+- **HudRingGauge** — SVG donut/ring with center value
+- **HudDigitalReadout** — Monospaced timestamp/hex display
+- **HudOverlayReadout** — Stacked label:value pairs with border accent
+- **HudSegmentedBar** — Discrete fill/empty segment bar
+- **HudControlSurfaceRow** — System engagement level or warning
+- **HudCombatRating** — Colored segment rating indicator
+
+![Stats Components](docs/screenshots/c-stats-1.png)
 
 ### `@scfools/hud-kit/charts`
 
@@ -103,6 +128,10 @@ import {
 import type { ChartSeries, ChartDataPoint } from '@scfools/hud-kit/charts';
 ```
 
+25 chart components including radar, line/area, heatmap, scatter, bubble, bars (grouped, stacked, waterfall, horizontal), gauges (ring, score, detection), power flow, thrust profile, stealth meter, and more. Plus 5 composite panels (offensive, defensive, power, radar, flight).
+
+![Chart Components](docs/screenshots/d-charts-1.png)
+
 ### `@scfools/hud-kit/comparison`
 
 Side-by-side comparison components.
@@ -114,6 +143,13 @@ import {
 } from '@scfools/hud-kit/comparison';
 ```
 
+- **HudComparisonRow** — Side-by-side metric comparison with alternating rows
+- **HudShipComparisonCard** — Entity card with image, overlay stats, controls
+- **HudTelemetryTable** — Multi-column table with status indicators and actions
+- **HudFleetHubCard** — Compact score card for fleet overview
+
+![Comparison Components](docs/screenshots/e-comparison.png)
+
 ### `@scfools/hud-kit/controls`
 
 Interactive controls: buttons, filters, alerts, tags.
@@ -121,6 +157,13 @@ Interactive controls: buttons, filters, alerts, tags.
 ```ts
 import { HudAlertCard, HudDataTag, HudButton, HudFilterPanel } from '@scfools/hud-kit/controls';
 ```
+
+- **HudAlertCard** — Warning/error/success alert with content projection
+- **HudDataTag** — Inline classification label (primary/secondary/danger)
+- **HudButton** — 3 variants: primary (filled), ghost (outlined), danger
+- **HudFilterPanel** — Container panel for filter controls
+
+![Controls Components](docs/screenshots/f-controls.png)
 
 ### `@scfools/hud-kit/edge`
 
